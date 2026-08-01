@@ -39,6 +39,7 @@ body {
 .container {
   width: 30%;
   background-color: rgb(255, 255, 255);
+  border-radius: 5%;
 }
 
 .slide {
@@ -50,11 +51,13 @@ body {
   display: block;
   width: 100%;
   height: auto;
+  border-radius: 5%;
 }
 .slider-footer {
   display: flex;
   justify-content: space-between;
   margin-top: 5%;
+  margin-bottom: 5%;
   align-items: center;
 }
 
@@ -179,4 +182,39 @@ body {
 }
 #slide9:checked ~ .slider-footer .caption-wrapper .caption {
   transform: translateX(-800%);
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: 90%;
+  }
+
+  .slider-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: none;
+  }
+
+  .navigation {
+    display: flex;
+    justify-content: center;
+    order: 1;
+  }
+
+  .navigation label {
+    width: 10px;
+    height: 10px;
+  }
+  .caption-wrapper {
+    order: 2;
+    margin-top: 6%;
+    width: 90%;
+    margin-bottom: 3%;
+  }
+
+  .caption {
+    display: flex;
+    align-items: center;
+  }
 }
